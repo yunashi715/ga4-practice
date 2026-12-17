@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECH PRACTICE LAB | 技術で未来をつくる</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: sans-serif;
+            color: #173047;
+            background: #f4f7fb;
+            line-height: 1.8;
+        }
+        header {
+            background: #fff;
+            padding: 20px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+        }
+        nav a {
+            margin-right: 18px;
+            color: #173047;
+            text-decoration: none;
+        }
+        .hero {
+            background: linear-gradient(120deg, #122c48, #2366a0);
+            color: white;
+            padding: 100px 8%;
+        }
+        h1 { font-size: clamp(32px, 5vw, 52px); }
+        section {
+            max-width: 1100px;
+            margin: auto;
+            padding: 50px 25px;
+        }
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            border-top: 4px solid #2366a0;
+        }
+        .button {
+            display: inline-block;
+            background: #2366a0;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 5px;
+            text-decoration: none;
+        }
+        footer {
+            padding: 30px;
+            text-align: center;
+            background: #122c48;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">TECH PRACTICE LAB</div>
+        <nav>
+            <a href="#business">事業紹介</a>
+            <a href="#blog">技術ブログ</a>
+            <a href="#recruit">採用情報</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>技術で、未来をつくる。</h1>
+        <p>半導体・ソフトウエア・AIの可能性を追求する。</p>
+    </div>
+
+    <section id="business">
+        <h2>事業紹介</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>半導体設計</h3>
+                <p>アナログ・デジタル回路の設計と検証。</p>
+            </div>
+            <div class="card">
+                <h3>ソフトウエア開発</h3>
+                <p>組み込みシステムやアプリケーションの開発。</p>
+            </div>
+            <div class="card">
+                <h3>AI・研究開発</h3>
+                <p>人工知能や先端技術を活用した研究開発。</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="blog">
+        <h2>技術ブログ</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>半導体とは？</h3>
+                <p>半導体の基本的な仕組みを解説します。</p>
+            </div>
+            <div class="card">
+                <h3>AIと半導体の関係</h3>
+                <p>AIの発展を支える半導体技術を紹介します。</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="recruit">
+        <h2>採用情報</h2>
+        <p>未来の技術を支えるエンジニアを募集しています。</p>
+        <a class="button" href="#business">事業内容を見る</a>
+    </section>
+
+    <footer>
+        <p>TECH PRACTICE LAB</p>
+        <p>本サイトはWeb解析の学習用に作成した架空の企業サイトです。</p>
+    </footer>
+</body>
+</html>
